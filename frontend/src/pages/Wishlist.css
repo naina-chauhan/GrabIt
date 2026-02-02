@@ -1,0 +1,75 @@
+.wishlist-page {
+  padding: 110px 0 2rem 0; /* Reduced from 140px to match thinner header */
+  min-height: 100vh;
+}
+
+.empty-wishlist {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.empty-wishlist p {
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.wishlist-item {
+  background: var(--secondary-bg);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.wishlist-item img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.wishlist-info {
+  padding: 1rem;
+}
+
+.wishlist-info h3 {
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.wishlist-info .price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary-cta);
+  margin-bottom: 1rem;
+}
+
+.wishlist-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.wishlist-actions .btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-icon {
+  background: transparent;
+  color: var(--secondary-cta);
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.btn-icon:hover {
+  color: var(--primary-cta);
+  transform: scale(1.1);
+}

@@ -1,0 +1,43 @@
+.order-success-page {
+  padding: 4rem 0;
+  min-height: calc(100vh - 140px);
+  display: flex;
+  align-items: center;
+}
+
+.success-card {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--secondary-bg);
+  padding: 3rem;
+  border-radius: 16px;
+}
+
+.success-icon {
+  font-size: 5rem;
+  color: #4caf50;
+  margin-bottom: 1rem;
+}
+
+.success-card h1 {
+  color: var(--primary-cta);
+  margin-bottom: 0.5rem;
+}
+
+.success-card p {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.order-id {
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+
+.success-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}

@@ -1,0 +1,127 @@
+.orders-page {
+  padding: 110px 0 2rem 0; /* Reduced from 140px to match thinner header */
+  min-height: 100vh;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.no-orders p {
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+}
+
+.orders-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.order-card {
+  background: var(--secondary-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  transition: all 0.3s;
+  display: block;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.order-id {
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+}
+
+.order-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.order-status {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.order-status.pending {
+  background: var(--secondary-cta);
+  color: var(--text);
+}
+
+.order-status.processing {
+  background: #2196f3;
+  color: var(--text);
+}
+
+.order-status.shipped {
+  background: #ff9800;
+  color: var(--text);
+}
+
+.order-status.delivered {
+  background: #4caf50;
+  color: var(--text);
+}
+
+.order-status.cancelled {
+  background: #f44336;
+  color: var(--text);
+}
+
+.order-items {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.order-items img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.more-items {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  border-radius: 8px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.order-total {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary-cta);
+}
+
+.order-items-count {
+  color: var(--text-secondary);
+}
