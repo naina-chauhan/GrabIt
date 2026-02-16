@@ -1,7 +1,38 @@
+# Dependencies
 node_modules/
-.env
+backend/node_modules/
 frontend/node_modules/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Build files
 frontend/build/
-uploads/
+dist/
+
+# Logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.kiro/
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Testing
+coverage/
+.nyc_output/

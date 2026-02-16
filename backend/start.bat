@@ -15,7 +15,7 @@ if errorlevel 1 (
 
 echo.
 echo Starting Backend Server...
-start "Backend Server" cmd /k "node backend/server.js"
+start "Backend Server" cmd /k "node server.js"
 
 echo.
 echo Waiting 3 seconds for backend to initialize...
@@ -23,7 +23,7 @@ timeout /t 3 /nobreak >nul
 
 echo.
 echo Starting Frontend Server...
-start "Frontend Server" cmd /k "cd frontend && npm start"
+start "Frontend Server" cmd /k "cd ../frontend && npm start"
 
 echo.
 echo ========================================

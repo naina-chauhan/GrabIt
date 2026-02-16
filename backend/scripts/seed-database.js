@@ -3,9 +3,9 @@ const bcrypt = require('bcryptjs');
 require('dotenv').config();
 
 // Import models
-const User = require('./backend/models/User');
-const Category = require('./backend/models/Category');
-const Product = require('./backend/models/Product');
+const User = require('../models/User');
+const Category = require('../models/Category');
+const Product = require('../models/Product');
 
 const seedDatabase = async () => {
   try {
